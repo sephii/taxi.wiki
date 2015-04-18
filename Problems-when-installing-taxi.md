@@ -31,3 +31,9 @@ To solve this you have to add these lines below to your ~/.bash_profile
 export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 ```
+
+## AttributeError: 'module' object has no attribute 'python_2_unicode_compatible'
+
+* V. MacOSX 10.8.3
+
+This is due to the way Python is installed on OS X. To solve this problem, run `sudo pip uninstall taxi`, then `brew install python`, then open a new terminal and run `sudo pip install taxi`.
